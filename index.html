@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramin Fathian | Research projects</title>
+<meta name="description" content="Research project pages by Ramin Fathian: wearable sensors, inertial measurement units (IMU) and machine learning for biomechanics, rehabilitation and healthcare.">
+<meta name="author" content="Ramin Fathian">
+<link rel="canonical" href="https://rfathian.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Ramin Fathian | Research projects">
+<meta property="og:description" content="Wearable sensors, IMUs and machine learning for biomechanics, rehabilitation and healthcare.">
+<meta property="og:url" content="https://rfathian.github.io/">
+<meta property="og:image" content="https://raw.githubusercontent.com/Rfathian/wheelchair-propulsion-events-jbhi-2024/main/figures/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ramin Fathian",
+  "url": "https://rfathian.github.io/",
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Alberta"},
+  "knowsAbout": ["wearable sensors", "inertial measurement units", "biomechanics", "machine learning", "time-series foundation models", "rehabilitation engineering"],
+  "sameAs": [
+    "https://www.raminfathian.com",
+    "https://scholar.google.com/citations?user=jAjtxlgAAAAJ",
+    "https://orcid.org/0000-0003-3157-7315",
+    "https://www.linkedin.com/in/rfathian/",
+    "https://github.com/Rfathian"
+  ]
+}
+</script>
+<style>
+:root{
+  --surface:#fcfcfb; --card:#ffffff; --ink:#0b0b0b; --ink2:#52514e; --muted:#8a8984;
+  --line:#e4e3df; --accent:#2a78d6; --chip:#eef4fc;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --surface:#1a1a19; --card:#232321; --ink:#f0efec; --ink2:#c3c2b7; --muted:#8d8c86;
+    --line:#383835; --accent:#3987e5; --chip:#1f2c3d;
+  }
+}
+:root[data-theme="dark"]{
+  --surface:#1a1a19; --card:#232321; --ink:#f0efec; --ink2:#c3c2b7; --muted:#8d8c86;
+  --line:#383835; --accent:#3987e5; --chip:#1f2c3d;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface);color:var(--ink);
+  font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:48px 16px 64px}
+header h1{font-size:2.3rem;line-height:1.15;margin:0 0 .4rem;letter-spacing:-.01em}
+header p.lead{color:var(--ink2);font-size:1.08rem;max-width:760px;margin:.2rem 0 1rem}
+.links{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0}
+.links a{border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;font-size:.92rem;color:var(--ink)}
+.links a:hover{border-color:var(--accent);text-decoration:none}
+h2{font-size:1.25rem;margin:2.6rem 0 1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block;background:var(--line)}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.venue{font-size:.8rem;color:var(--ink2);display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{background:var(--chip);border-radius:6px;padding:.05rem .5rem}
+.card h3{font-size:1.04rem;line-height:1.3;margin:0}
+.card p{margin:0;color:var(--ink2);font-size:.93rem}
+.card .actions{margin-top:auto;display:flex;gap:.9rem;font-size:.92rem;padding-top:.4rem}
+footer{margin-top:3rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:1rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Ramin Fathian</h1>
+  <p class="lead">Wearable sensors and machine learning for human movement, rehabilitation and healthcare. PhD candidate at the University of Alberta (Neuromuscular Control &amp; Biomechanics Lab). Each project below has a page explaining the method, its figures and its results.</p>
+  <nav class="links" aria-label="Profiles">
+    <a href="https://www.raminfathian.com">Website</a>
+    <a href="https://scholar.google.com/citations?user=jAjtxlgAAAAJ">Google Scholar</a>
+    <a href="https://orcid.org/0000-0003-3157-7315">ORCID</a>
+    <a href="https://www.linkedin.com/in/rfathian/">LinkedIn</a>
+    <a href="https://github.com/Rfathian">GitHub</a>
+  </nav>
+</header>
+
+<h2>Wheelchair propulsion and wearable biomechanics</h2>
+<div class="grid">
+  <article class="card">
+    <img src="https://raw.githubusercontent.com/Rfathian/wheelchair-propulsion-events-jbhi-2024/main/figures/banner.png" alt="Wavelet scalogram above a hand-acceleration trace with hand-contact and hand-release markers" loading="lazy">
+    <div class="body">
+      <div class="venue"><span class="chip">IEEE JBHI 2024</span><span>First author</span></div>
+      <h3>Wheelchair propulsion event detection from a single hand-worn IMU</h3>
+      <p>Hand contact and release on the push-rim from one hand IMU, with a wavelet detector that adapts to propulsion speed. Validated against an instrumented wheelchair in 23 participants.</p>
+      <div class="actions"><a href="https://github.com/Rfathian/wheelchair-propulsion-events-jbhi-2024">Project page</a><a href="https://doi.org/10.1109/JBHI.2024.3407525">Paper</a></div>
+    </div>
+  </article>
+  <article class="card">
+    <img src="https://rfathian.github.io/IMU-Countermovement-Jump/static/images/IMU%20for%20Countermovement%20Jump.jpg" alt="Sequence of a countermovement jump with a sacrum-mounted IMU" loading="lazy">
+    <div class="body">
+      <div class="venue"><span class="chip">Sports Biomechanics 2022</span><span>First author</span></div>
+      <h3>Countermovement jump height from a single sacrum-mounted IMU</h3>
+      <p>Jump height with and without arm swing from one IMU, validated against a force plate and motion capture recorded at the same time.</p>
+      <div class="actions"><a href="https://rfathian.github.io/IMU-Countermovement-Jump/">Project page</a><a href="https://doi.org/10.1080/14763141.2022.2032296">Paper</a></div>
+    </div>
+  </article>
+  <article class="card">
+    <img src="https://rfathian.github.io/IMU-NET/static/images/carousel1.jpg" alt="IMU-NET project illustration" loading="lazy">
+    <div class="body">
+      <div class="venue"><span class="chip">2023</span><span>Exploratory study</span></div>
+      <h3>IMU-NET: learning from large, diverse IMU datasets</h3>
+      <p>Can IMU data pooled from many activities improve the accuracy and data efficiency of biomechanical estimates? An early step towards IMU foundation models.</p>
+      <div class="actions"><a href="https://rfathian.github.io/IMU-NET/">Project page</a></div>
+    </div>
+  </article>
+</div>
+
+<h2>Machine learning for clinical prediction</h2>
+<div class="grid">
+  <article class="card">
+    <img src="https://raw.githubusercontent.com/Rfathian/breast-cancer-sln-tabnet-2024/main/figures/banner.png" alt="Project banner for sentinel lymph node prediction with TabNet" loading="lazy">
+    <div class="body">
+      <div class="venue"><span class="chip">Scientific Reports 2024</span><span>Co-author, models</span></div>
+      <h3>Predicting sentinel lymph node metastasis in breast cancer with TabNet</h3>
+      <p>Attention-based deep learning on preoperative features from 1,832 patients, compared with logistic regression.</p>
+      <div class="actions"><a href="https://github.com/Rfathian/breast-cancer-sln-tabnet-2024">Project page</a><a href="https://doi.org/10.1038/s41598-024-51244-y">Paper</a></div>
+    </div>
+  </article>
+  <article class="card">
+    <img src="https://raw.githubusercontent.com/Rfathian/sln-tabular-foundation-models/main/figures/banner.png" alt="Project banner for tabular foundation models on sentinel lymph node prediction" loading="lazy">
+    <div class="body">
+      <div class="venue"><span class="chip">2026</span><span>Manuscript in preparation</span></div>
+      <h3>Tabular foundation models for sentinel lymph node prediction</h3>
+      <p>TabPFN and TabICL against CatBoost, TabNet and logistic regression, under repeated, temporal and cross-population validation.</p>
+      <div class="actions"><a href="https://github.com/Rfathian/sln-tabular-foundation-models">Project page</a></div>
+    </div>
+  </article>
+</div>
+
+<footer>
+  Page content: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Each project page states its own data sources.
+</footer>
+</div>
+</body>
+</html>
