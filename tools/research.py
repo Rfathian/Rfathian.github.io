@@ -230,3 +230,24 @@ def impact_factor(e: dict) -> str:
         if e["venue"].startswith(k):
             return v
     return "—"
+
+# Public coverage, awards and talks about a work (verified links only), keyed by title start.
+MEDIA = {
+    "Variation of kinematic metrics with perceived fatigue": [
+        dict(type="news", title="AI-powered sensors predict fatigue in skaters",
+             source="University of Alberta News · Feb 2026 (covers this paper)",
+             url="https://www.ualberta.ca/en/news/spotlights/2026/02-feb/ai-powered-sensors-predict-fatigue-in-skaters.html")],
+    "Feasibility and validity of wearable sensors": [
+        dict(type="award", title="Winner of the SMART Network Innovation Fund (shoulder strain injury in wheelchair users)",
+             source="Neuromuscular Control & Biomechanics Lab · Aug 2020",
+             url="https://www.ncbl.ualberta.ca/news/2020/8/25/ramin-fathian-winner-of-smart-network-innovation-fund")],
+}
+
+for _e in ENTRIES:
+    _m = lookup(MEDIA, _e["title"])
+    if _m:
+        _e["media"] = _m
+    if _e["title"].startswith("Feasibility and validity of wearable sensors"):
+        for _x in _e.get("earlier", []):
+            if _x["title"].startswith("Manual wheelchair stroke time"):
+                _x["link"] = ("open access", "https://librarydocs.vre3.upei.ca/islandora/object/csme2021%3A11")
