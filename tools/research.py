@@ -42,7 +42,7 @@ ENTRIES = [
          earlier=[dict(authors="Fathian R, Khandan A, Ho C, Rouhani H",
                        title="Estimating push phase duration of wheelchair propulsion using hand mounted IMU",
                        venue="Topics in Spinal Cord Injury Rehabilitation 29(Suppl):233; 10th National Spinal Cord Injury Conference, Toronto. Student Competition (Technology Innovation), 2nd Place Award",
-                       year=2023, link=("poster", "assets/pushphase.jpg")),
+                       year=2023, link=("poster", "https://rfathian.github.io/assets/pushphase.jpg")),
                   dict(authors="Fathian R, Noamani A, Ho C, Rouhani H",
                        title="Manual wheelchair stroke time estimation using hand-mounted sensor",
                        venue="CSME International Congress, Charlottetown; Progress in Canadian Mechanical Engineering vol. 4",

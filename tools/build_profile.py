@@ -1,6 +1,6 @@
 """Build the GitHub profile README (repo Rfathian/Rfathian) from tools/research.py.
 
-    python tools/build_profile.py > ../profile/README.md
+    python tools/build_profile.py ../profile/README.md
 """
 from __future__ import annotations
 
@@ -43,7 +43,11 @@ def main() -> None:
                     lk = f" [{x['link'][0]}]({x['link'][1]})" if x.get("link") else ""
                     out.append(f"  - {bold_me(x['authors'])}. {x['title']}. *{x['venue']}*, {x['year']}.{lk}")
                 out.append("\n  </details>")
-    print("\n".join(out))
+    text = "\n".join(out) + "\n"
+    if len(sys.argv) > 1:
+        Path(sys.argv[1]).write_text(text, encoding="utf-8", newline="\n")
+    else:
+        sys.stdout.buffer.write(text.encode("utf-8"))
 
 
 if __name__ == "__main__":
