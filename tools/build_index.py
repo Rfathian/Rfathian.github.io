@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from research import APPROACH, DATA, ENTRIES, ME, THEMES, lookup  # noqa: E402
+from research import APPROACH, DATA, ENTRIES, IF_LABEL, ME, THEMES, impact_factor, lookup  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 E = html.escape
@@ -31,12 +31,13 @@ def table_html() -> str:
         venue = re.sub(r"\s+\d.*$", "", e["venue"]) if e["kind"] == "journal" else e["venue"]
         rows.append(
             f'<tr data-tags="{" ".join(sorted(tags(e)))}"><td>{e["year"]}</td>'
-            f'<td class="tt">{E(e["title"])}</td><td>{E(venue)}</td><td>{KIND[e["kind"]]}</td>'
+            f'<td class="tt">{E(e["title"])}</td><td>{E(venue)}</td><td class="num">{impact_factor(e)}</td><td>{KIND[e["kind"]]}</td>'
             f'<td>{E(lookup(APPROACH, e["title"]) or "")}</td>'
             f'<td class="num">{n if n else "—"}</td><td class="lk">{link_html}</td></tr>')
     return ('<div class="tablewrap"><table class="overview"><thead><tr><th>Year</th><th>Paper</th>'
-            '<th>Venue</th><th>Type</th><th>Approach</th><th>Earlier versions</th><th>Links</th>'
-            '</tr></thead><tbody>' + "".join(rows) + "</tbody></table></div>")
+            f'<th>Venue</th><th title="{E(IF_LABEL)}">Impact factor*</th><th>Type</th><th>Approach</th><th>Earlier versions</th><th>Links</th>'
+            '</tr></thead><tbody>' + "".join(rows) + "</tbody></table></div>"
+            f'<p class="note">* {E(IF_LABEL)}. Conference papers and projects have no impact factor.</p>')
 
 
 def authors_html(a: str) -> str:

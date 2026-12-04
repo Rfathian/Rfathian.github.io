@@ -11,7 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 
-from research import APPROACH, DATA, ENTRIES, ME, THEMES, lookup  # noqa: E402
+from research import APPROACH, DATA, ENTRIES, IF_LABEL, ME, THEMES, impact_factor, lookup  # noqa: E402
 
 KIND = {"journal": "Journal", "conference": "Conference", "thesis": "Thesis", "project": "Project"}
 
@@ -30,8 +30,8 @@ def bold_me(a: str) -> str:
 
 def main() -> None:
     out = [HEAD, "\n#### At a glance\n",
-           "| Year | Paper | Venue | Type | Approach | Earlier versions | Links |",
-           "|---|---|---|---|---|:-:|---|"]
+           "| Year | Paper | Venue | Impact factor* | Type | Approach | Earlier versions | Links |",
+           "|---|---|---|:-:|---|---|:-:|---|"]
     for e in sorted(ENTRIES, key=lambda e: (-e["year"], e["kind"] != "journal", e["title"])):
         links = list(e.get("links", []))
         d = lookup(DATA, e["title"])
@@ -40,8 +40,9 @@ def main() -> None:
         lk = " · ".join(f"[{l}]({u})" for l, u in links) or "—"
         venue = re.sub(r"\s+\d.*$", "", e["venue"]) if e["kind"] == "journal" else e["venue"]
         n = len(e.get("earlier", []))
-        out.append(f"| {e['year']} | {e['title']} | {venue} | {KIND[e['kind']]} | "
+        out.append(f"| {e['year']} | {e['title']} | {venue} | {impact_factor(e)} | {KIND[e['kind']]} | "
                    f"{lookup(APPROACH, e['title']) or ''} | {n if n else '—'} | {lk} |")
+    out.append(f"\n<sub>* {IF_LABEL}. Conference papers and projects have no impact factor.</sub>")
     out.append("\n### By topic")
     for key, name in THEMES:
         items = sorted((e for e in ENTRIES if e["theme"] == key),

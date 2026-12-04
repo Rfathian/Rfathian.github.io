@@ -207,3 +207,26 @@ def lookup(table: dict, title: str):
         if title.startswith(k):
             return v
     return None
+
+# Clarivate Journal Impact Factor, 2025 (Journal Citation Reports released June 2026),
+# keyed by the start of the journal name in `venue`. Verify against JCR before changing.
+IF_LABEL = "2025 Journal Impact Factor (Clarivate JCR, released June 2026)"
+IMPACT_FACTOR = {
+    "IEEE Journal of Biomedical and Health Informatics": "7.7",
+    "Journal of NeuroEngineering and Rehabilitation": "6.0",
+    "Annals of Biomedical Engineering": "5.2",
+    "Scientific Reports": "4.9",
+    "Sensors": "4.0",
+    "Journal of Strength and Conditioning Research": "3.0",
+    "PLOS ONE": "2.8",
+    "Sports Biomechanics": "2.0",
+}
+
+
+def impact_factor(e: dict) -> str:
+    if e["kind"] != "journal":
+        return "—"
+    for k, v in IMPACT_FACTOR.items():
+        if e["venue"].startswith(k):
+            return v
+    return "—"
