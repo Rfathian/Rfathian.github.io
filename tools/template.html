@@ -84,6 +84,18 @@ details.earlier ul{margin:.35rem 0 0;padding-left:1.1rem}
 details.earlier li{margin:.25rem 0}
 details.earlier b{color:var(--ink)}
 .hidden{display:none !important}
+h3.ovh{font-size:1.15rem;margin:1.6rem 0 .6rem}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table.overview{border-collapse:collapse;width:100%;font-size:.86rem;min-width:860px}
+table.overview th{position:sticky;top:0;background:var(--chip);text-align:left;font-weight:600;padding:.55rem .65rem;border-bottom:1px solid var(--line);white-space:nowrap}
+table.overview td{padding:.5rem .65rem;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink2)}
+table.overview tr:last-child td{border-bottom:0}
+table.overview td.tt{color:var(--ink);font-weight:500;min-width:260px}
+table.overview td.num{text-align:center}
+table.overview td:nth-child(5){min-width:190px}
+table.overview td:nth-child(3){min-width:150px}
+table.overview td.lk{white-space:nowrap}
+table.overview tbody tr:hover td{background:var(--chip)}
 footer{margin-top:3rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:1rem}
 @media (max-width:680px){
   .item.big{grid-template-columns:1fr}
@@ -117,6 +129,10 @@ footer{margin-top:3rem;color:var(--muted);font-size:.85rem;border-top:1px solid 
   <button type="button" data-f="page" aria-pressed="false">With project page</button>
 </div>
 
+<h3 class="ovh">At a glance</h3>
+{{TABLE}}
+
+<h3 class="ovh">By topic</h3>
 {{SECTIONS}}
 
 <footer>
@@ -132,6 +148,10 @@ footer{margin-top:3rem;color:var(--muted);font-size:.85rem;border-top:1px solid 
       var t=(it.dataset.tags||'').split(' ');
       it.classList.toggle('hidden', !(f==='all' || t.indexOf(f)>=0));
       if(f==='conference'){ it.querySelectorAll('details.earlier').forEach(function(d){d.open=true;}); }
+    });
+    document.querySelectorAll('table.overview tbody tr').forEach(function(r){
+      var t=(r.dataset.tags||'').split(' ');
+      r.classList.toggle('hidden', !(f==='all' || t.indexOf(f)>=0));
     });
     document.querySelectorAll('section.theme').forEach(function(s){
       s.classList.toggle('hidden', !s.querySelector('.item:not(.hidden)'));

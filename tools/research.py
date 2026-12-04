@@ -174,3 +174,36 @@ ENTRIES = [
          authors="", venue="Project, Shiraz University",
          summary="A three-wheel omni-directional robot with closed-loop motor control, visual-inertial odometry fusing IMU and fiducial-marker vision (complementary and extended Kalman filters), convex trajectory optimisation, and a Q-learning agent tuned through real-world trials."),
 ]
+
+# Short "approach" note per work (sensor · method), keyed by the start of the title.
+APPROACH = {
+    "Monitoring wheelchair propulsion patterns": "Hand IMU · wavelet features · SVM / MLP",
+    "Feasibility and validity of wearable sensors": "Hand IMU · wavelet transform · cadence adaptation",
+    "A novel approach to assessing ice skating sprint": "Wearable IMUs · sprint metrics",
+    "Variation of kinematic metrics with perceived fatigue": "Wearable IMUs · fatigue and kinematics",
+    "Assessment of countermovement jump": "Sacrum IMU · strapdown integration",
+    "Assessment of three-dimensional kinematics": "Lower-limb IMUs · 3D joint angles",
+    "Measurement of temporal and spatial parameters": "Skate IMUs · stride-event detection",
+    "Face touch monitoring": "Wrist IMU · dynamic time warping · k-NN",
+    "Exploring feasibility of using IMU data": "Multi-dataset IMU · deep learning",
+    "Gait phase identification": "IMU · gradient-boosted models",
+    "Sitting direction assessment": "Interface pressure · centre of pressure",
+    "Prediction of sentinel lymph node": "Tabular deep learning (TabNet)",
+    "Tabular foundation models": "TabPFN · TabICL · CatBoost",
+    "Experts employ a target-locking": "Eye tracking · tool motion",
+    "Optimization of the on-off angle": "Pneumatic exoskeleton · optimisation",
+    "4-wheel robot positioning": "Mobile robot · image processing",
+    "Autonomous holonomic navigation": "Vision-IMU fusion · Q-learning",
+}
+
+# Extra resources shown in the table (public only; never private repos).
+DATA = {
+    "Assessment of countermovement jump": ("Sample data", "https://github.com/Rfathian/IMU-Countermovement-Jump/tree/master/Dataset"),
+}
+
+
+def lookup(table: dict, title: str):
+    for k, v in table.items():
+        if title.startswith(k):
+            return v
+    return None

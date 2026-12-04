@@ -7,10 +7,36 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from research import ENTRIES, ME, THEMES  # noqa: E402
+from research import APPROACH, DATA, ENTRIES, ME, THEMES, lookup  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 E = html.escape
+KIND = {"journal": "Journal", "conference": "Conference", "thesis": "Thesis", "project": "Project"}
+
+
+def ordered() -> list[dict]:
+    """All entries, newest first; journal before others within a year."""
+    return sorted(ENTRIES, key=lambda e: (-e["year"], e["kind"] != "journal", e["title"]))
+
+
+def table_html() -> str:
+    rows = []
+    for e in ordered():
+        links = [(lbl, u) for lbl, u in e.get("links", [])]
+        d = lookup(DATA, e["title"])
+        if d:
+            links.append(d)
+        link_html = " · ".join(f'<a href="{E(u)}">{E(lbl)}</a>' for lbl, u in links) or "—"
+        n = len(e.get("earlier", []))
+        venue = re.sub(r"\s+\d.*$", "", e["venue"]) if e["kind"] == "journal" else e["venue"]
+        rows.append(
+            f'<tr data-tags="{" ".join(sorted(tags(e)))}"><td>{e["year"]}</td>'
+            f'<td class="tt">{E(e["title"])}</td><td>{E(venue)}</td><td>{KIND[e["kind"]]}</td>'
+            f'<td>{E(lookup(APPROACH, e["title"]) or "")}</td>'
+            f'<td class="num">{n if n else "—"}</td><td class="lk">{link_html}</td></tr>')
+    return ('<div class="tablewrap"><table class="overview"><thead><tr><th>Year</th><th>Paper</th>'
+            '<th>Venue</th><th>Type</th><th>Approach</th><th>Earlier versions</th><th>Links</th>'
+            '</tr></thead><tbody>' + "".join(rows) + "</tbody></table></div>")
 
 
 def authors_html(a: str) -> str:
@@ -70,7 +96,7 @@ def build() -> str:
         sections.append(f'<section class="theme"><h3>{E(name)}</h3>'
                         + "".join(entry_html(e) for e in items) + "</section>")
     tpl = (ROOT / "tools" / "template.html").read_text(encoding="utf-8")
-    out = tpl.replace("{{SECTIONS}}", "\n".join(sections))
+    out = tpl.replace("{{SECTIONS}}", "\n".join(sections)).replace("{{TABLE}}", table_html())
     out = out.replace("{{N_JOURNAL}}", str(j)).replace("{{N_CONF}}", str(c))
     return out
 
