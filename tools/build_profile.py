@@ -20,7 +20,7 @@ HEAD = """### Ramin Fathian
 Wearable sensors and machine learning for human movement, rehabilitation, sport and healthcare.
 PhD candidate at the University of Alberta (Neuromuscular Control & Biomechanics Lab).
 
-**Research, with images and filters: [rfathian.github.io](https://rfathian.github.io/)** · [Website](https://www.raminfathian.com) · [Google Scholar](https://scholar.google.com/citations?user=jAjtxlgAAAAJ) · [ORCID](https://orcid.org/0000-0003-3157-7315) · [LinkedIn](https://www.linkedin.com/in/rfathian/)
+**Research, with images and filters: [rfathian.github.io](https://rfathian.github.io/)** · [Google Scholar](https://scholar.google.com/citations?user=jAjtxlgAAAAJ) · [ORCID](https://orcid.org/0000-0003-3157-7315) · [LinkedIn](https://www.linkedin.com/in/rfathian/)
 """
 
 
