@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ramin Fathian | Research projects and publications</title>
-<meta name="description" content="Research projects and publications of Ramin Fathian: wearable sensors, inertial measurement units (IMU) and machine learning for biomechanics, rehabilitation, sport and healthcare.">
+<title>Ramin Fathian | Research</title>
+<meta name="description" content="Research of Ramin Fathian: wearable sensors, inertial measurement units (IMU) and machine learning for biomechanics, rehabilitation, sport and healthcare. Papers, project pages and code.">
 <meta name="author" content="Ramin Fathian">
 <link rel="canonical" href="https://rfathian.github.io/">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Ramin Fathian | Research projects and publications">
+<meta property="og:title" content="Ramin Fathian | Research">
 <meta property="og:description" content="Wearable sensors, IMUs and machine learning for biomechanics, rehabilitation, sport and healthcare.">
 <meta property="og:url" content="https://rfathian.github.io/">
 <meta property="og:image" content="https://rfathian.github.io/assets/jbhi.jpg">
@@ -50,34 +50,45 @@
 body{margin:0;background:var(--surface);color:var(--ink);
   font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
-.wrap{max-width:1080px;margin:0 auto;padding:44px 16px 64px}
+.wrap{max-width:1000px;margin:0 auto;padding:44px 16px 64px}
 header.top{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
 header.top img{width:140px;height:140px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
 header.top .who{flex:1;min-width:260px}
-header h1{font-size:2.2rem;line-height:1.15;margin:0 0 .35rem;letter-spacing:-.01em}
-header p.lead{color:var(--ink2);font-size:1.05rem;max-width:760px;margin:.2rem 0 .8rem}
-.links{display:flex;flex-wrap:wrap;gap:.5rem}
-.links a{border:1px solid var(--line);border-radius:999px;padding:.28rem .85rem;font-size:.9rem;color:var(--ink)}
-.links a:hover{border-color:var(--accent);text-decoration:none}
-nav.toc{margin:1.6rem 0 0;font-size:.95rem;color:var(--ink2)}
-nav.toc a{margin-right:1rem}
-h2{font-size:1.3rem;margin:2.6rem 0 .3rem}
-h3.group{font-size:1.02rem;color:var(--ink2);font-weight:600;margin:1.6rem 0 .8rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
-.card .thumb{width:100%;aspect-ratio:16/8;object-fit:contain;display:block;background:var(--imgbg);border-bottom:1px solid var(--line)}
-.card .thumb.cover{object-fit:cover}
-.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:.45rem;flex:1}
-.venue{font-size:.8rem;color:var(--ink2)}
-.chip{background:var(--chip);border-radius:6px;padding:.08rem .5rem}
-.card h4{font-size:1rem;line-height:1.32;margin:0}
-.card p{margin:0;color:var(--ink2);font-size:.92rem}
-.card .actions{margin-top:auto;display:flex;gap:.9rem;font-size:.92rem;padding-top:.4rem}
-ol.pubs{padding-left:1.4rem;margin:.4rem 0 0}
-ol.pubs li{margin:.55rem 0;color:var(--ink2);font-size:.94rem}
-ol.pubs li .t{color:var(--ink)}
-ol.pubs li b{color:var(--ink)}
+h1{font-size:2.2rem;line-height:1.15;margin:0 0 .35rem;letter-spacing:-.01em}
+p.lead{color:var(--ink2);font-size:1.05rem;max-width:760px;margin:.2rem 0 .8rem}
+.links-top{display:flex;flex-wrap:wrap;gap:.5rem}
+.links-top a{border:1px solid var(--line);border-radius:999px;padding:.28rem .85rem;font-size:.9rem;color:var(--ink)}
+.links-top a:hover{border-color:var(--accent);text-decoration:none}
+h2{font-size:1.35rem;margin:2.4rem 0 .2rem}
+.counts{color:var(--ink2);font-size:.92rem;margin:0 0 .9rem}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 .4rem;position:sticky;top:0;background:var(--surface);padding:.6rem 0;z-index:2}
+.filters button{font:inherit;font-size:.88rem;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:999px;padding:.3rem .9rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+section.theme h3{font-size:1.05rem;color:var(--ink2);font-weight:600;margin:2rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 14px;overflow:hidden}
+.item.big{display:grid;grid-template-columns:260px 1fr}
+.item .thumb{width:100%;height:100%;min-height:150px;max-height:230px;object-fit:contain;background:var(--imgbg);border-right:1px solid var(--line)}
+.item .thumb.cover{object-fit:cover}
+.item.row{border-style:dashed}
+.txt{padding:14px 16px;display:flex;flex-direction:column;gap:.35rem;min-width:0}
+.kind{font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.txt h4{font-size:1.02rem;line-height:1.32;margin:0}
+.meta{font-size:.88rem;color:var(--ink2)}
+.meta b{color:var(--ink)}
+.sum{margin:0;color:var(--ink2);font-size:.92rem}
+.links{font-size:.92rem}
+details.earlier{font-size:.86rem;color:var(--ink2)}
+details.earlier summary{cursor:pointer;color:var(--ink2)}
+details.earlier ul{margin:.35rem 0 0;padding-left:1.1rem}
+details.earlier li{margin:.25rem 0}
+details.earlier b{color:var(--ink)}
+.hidden{display:none !important}
 footer{margin-top:3rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:1rem}
+@media (max-width:680px){
+  .item.big{grid-template-columns:1fr}
+  .item .thumb{border-right:0;border-bottom:1px solid var(--line);max-height:220px}
+}
 </style>
 </head>
 <body>
@@ -87,7 +98,7 @@ footer{margin-top:3rem;color:var(--muted);font-size:.85rem;border-top:1px solid 
   <div class="who">
     <h1>Ramin Fathian</h1>
     <p class="lead">Wearable sensors and machine learning for human movement, rehabilitation, sport and healthcare. PhD candidate at the University of Alberta (Neuromuscular Control &amp; Biomechanics Lab).</p>
-    <nav class="links" aria-label="Profiles">
+    <nav class="links-top" aria-label="Profiles">
       <a href="https://www.raminfathian.com">Website</a>
       <a href="https://scholar.google.com/citations?user=jAjtxlgAAAAJ">Google Scholar</a>
       <a href="https://orcid.org/0000-0003-3157-7315">ORCID</a>
@@ -96,171 +107,42 @@ footer{margin-top:3rem;color:var(--muted);font-size:.85rem;border-top:1px solid 
     </nav>
   </div>
 </header>
-<nav class="toc"><a href="#projects">Projects</a><a href="#publications">Publications</a></nav>
 
-<h2 id="projects">Projects</h2>
-
-<h3 class="group">Manual wheelchair propulsion</h3>
-<div class="grid">
-  <article class="card">
-    <img class="thumb" src="https://rfathian.github.io/wheelchair-propulsion-patterns-jner-2026/figures/fig1_patterns.png" alt="The four manual wheelchair propulsion patterns" loading="lazy">
-    <div class="body">
-      <div class="venue"><span class="chip">Journal of NeuroEngineering and Rehabilitation · 2026</span></div>
-      <h4>Monitoring wheelchair propulsion patterns: feasibility and validity of using wearable sensors</h4>
-      <p>Semicircular, arc, single-loop and double-loop propulsion classified from one hand IMU with wavelet features: 95% accuracy on people the model never saw.</p>
-      <div class="actions"><a href="https://rfathian.github.io/wheelchair-propulsion-patterns-jner-2026/">Project page</a><a href="https://doi.org/10.1186/s12984-025-01823-5">Paper</a></div>
-    </div>
-  </article>
-  <article class="card">
-    <img class="thumb" src="assets/jbhi.jpg" alt="Graphical abstract: hand-mounted IMU, wavelet-based contact and release detection with cadence adaptation, and estimated push and recovery durations" loading="lazy">
-    <div class="body">
-      <div class="venue"><span class="chip">IEEE Journal of Biomedical and Health Informatics · 2024</span></div>
-      <h4>Feasibility and validity of wearable sensors for monitoring temporal parameters in manual wheelchair propulsion</h4>
-      <p>Hand contact and release on the push-rim from one hand IMU, with a wavelet detector that adapts to propulsion speed. Validated against an instrumented wheelchair in 23 participants.</p>
-      <div class="actions"><a href="https://github.com/Rfathian/wheelchair-propulsion-events-jbhi-2024">Project page</a><a href="https://doi.org/10.1109/JBHI.2024.3407525">Paper</a></div>
-    </div>
-  </article>
-  <article class="card">
-    <img class="thumb" src="assets/pushphase.jpg" alt="Conference poster: estimating push phase duration of wheelchair propulsion using a hand-mounted IMU" loading="lazy">
-    <div class="body">
-      <div class="venue"><span class="chip">Topics in Spinal Cord Injury Rehabilitation · 2023</span></div>
-      <h4>Estimating push phase duration of wheelchair propulsion using hand mounted IMU</h4>
-      <p>10th National Spinal Cord Injury Conference, Toronto. Student Competition (Technology Innovation), 2nd Place Award.</p>
-      <div class="actions"><a href="https://github.com/Rfathian/wheelchair-propulsion-events-jbhi-2024">Related project page</a></div>
-    </div>
-  </article>
+<h2 id="research">Research</h2>
+<p class="counts">9 journal articles, 17 conference papers and an MSc thesis, grouped by topic. Conference versions are listed under the journal paper they led to.</p>
+<div class="filters" role="group" aria-label="Filter">
+  <button type="button" data-f="all" aria-pressed="true">All</button>
+  <button type="button" data-f="journal" aria-pressed="false">Journal articles</button>
+  <button type="button" data-f="conference" aria-pressed="false">Conference papers</button>
+  <button type="button" data-f="page" aria-pressed="false">With project page</button>
 </div>
 
-<h3 class="group">Wearable sensing for sport and health</h3>
-<div class="grid">
-  <article class="card">
-    <img class="thumb cover" src="https://rfathian.github.io/IMU-Countermovement-Jump/static/images/IMU%20for%20Countermovement%20Jump.jpg" alt="Sequence of a countermovement jump with a sacrum-mounted IMU" loading="lazy">
-    <div class="body">
-      <div class="venue"><span class="chip">Sports Biomechanics · 2024</span></div>
-      <h4>Assessment of countermovement jump with and without arm swing using a single inertial measurement unit</h4>
-      <p>Jump height with and without arm swing from one sacrum IMU, validated against a force plate and motion capture at the same time.</p>
-      <div class="actions"><a href="https://rfathian.github.io/IMU-Countermovement-Jump/">Project page</a><a href="https://doi.org/10.1080/14763141.2022.2032296">Paper</a></div>
-    </div>
-  </article>
-  <article class="card">
-    <img class="thumb" src="assets/facetouch.jpg" alt="Wrist-worn IMU and the DTW processing of a face touch" loading="lazy">
-    <div class="body">
-      <div class="venue"><span class="chip">PLOS ONE · 2023</span></div>
-      <h4>Face touch monitoring using an instrumented wristband using dynamic time warping and k-nearest neighbours</h4>
-      <p>Dynamic time warping and k-nearest neighbours detect face touches from one smartwatch-style sensor, in the lab and during daily life.</p>
-      <div class="actions"><a href="https://rfathian.github.io/face-touch-wristband-plosone-2023/">Project page</a><a href="https://doi.org/10.1371/journal.pone.0281778">Paper</a></div>
-    </div>
-  </article>
-  <article class="card">
-    <img class="thumb" src="assets/hockeytemporal.jpg" alt="Skate acceleration and ground reaction force with detected stride events" loading="lazy">
-    <div class="body">
-      <div class="venue"><span class="chip">Scientific Reports · 2022</span></div>
-      <h4>Measurement of temporal and spatial parameters of ice hockey skating using a wearable system</h4>
-      <p>Skate-mounted IMUs detect stride events and estimate temporal and spatial skating parameters.</p>
-      <div class="actions"><a href="https://doi.org/10.1038/s41598-022-26777-9">Paper</a></div>
-    </div>
-  </article>
-  <article class="card">
-    <img class="thumb" src="assets/hockey3d.jpg" alt="Root-mean-square error of joint angles estimated by wearable sensors during skating" loading="lazy">
-    <div class="body">
-      <div class="venue"><span class="chip">Sensors · 2023</span></div>
-      <h4>Assessment of three-dimensional kinematics of high- and low-calibre hockey skaters on synthetic ice using wearable sensors</h4>
-      <p>Lower-limb joint angles of hockey skaters from wearable sensors, compared between high- and low-calibre players.</p>
-      <div class="actions"><a href="https://doi.org/10.3390/s23010334">Paper</a></div>
-    </div>
-  </article>
-  <article class="card">
-    <img class="thumb cover" src="https://rfathian.github.io/IMU-NET/static/images/carousel1.jpg" alt="IMU-NET project illustration" loading="lazy">
-    <div class="body">
-      <div class="venue"><span class="chip">Alberta Biomedical Engineering Conference · 2023</span></div>
-      <h4>Exploring feasibility of using IMU data from diverse activities to detect biomechanical parameters</h4>
-      <p>Can IMU data pooled from many activities improve the accuracy and data efficiency of biomechanical estimates? An early step towards IMU foundation models.</p>
-      <div class="actions"><a href="https://rfathian.github.io/IMU-NET/">Project page</a></div>
-    </div>
-  </article>
-</div>
-
-<h3 class="group">Machine learning for clinical prediction</h3>
-<div class="grid">
-  <article class="card">
-    <img class="thumb cover" src="https://raw.githubusercontent.com/Rfathian/breast-cancer-sln-tabnet-2024/main/figures/banner.png" alt="Project banner for sentinel lymph node prediction with TabNet" loading="lazy">
-    <div class="body">
-      <div class="venue"><span class="chip">Scientific Reports · 2024</span></div>
-      <h4>Prediction of sentinel lymph node metastasis in breast cancer patients based on preoperative features: a deep machine learning approach</h4>
-      <p>Attention-based deep learning (TabNet) on preoperative features from 1,832 patients, compared with logistic regression.</p>
-      <div class="actions"><a href="https://github.com/Rfathian/breast-cancer-sln-tabnet-2024">Project page</a><a href="https://doi.org/10.1038/s41598-024-51244-y">Paper</a></div>
-    </div>
-  </article>
-  <article class="card">
-    <img class="thumb cover" src="https://raw.githubusercontent.com/Rfathian/sln-tabular-foundation-models/main/figures/banner.png" alt="Project banner for tabular foundation models on sentinel lymph node prediction" loading="lazy">
-    <div class="body">
-      <div class="venue"><span class="chip">2026</span></div>
-      <h4>Tabular foundation models for preoperative prediction of sentinel lymph node metastasis in breast cancer</h4>
-      <p>TabPFN and TabICL against CatBoost, TabNet and logistic regression, under repeated, temporal and cross-population validation. Manuscript in preparation.</p>
-      <div class="actions"><a href="https://github.com/Rfathian/sln-tabular-foundation-models">Project page</a></div>
-    </div>
-  </article>
-</div>
-
-<h3 class="group">Robotics</h3>
-<div class="grid">
-  <article class="card">
-    <div class="body">
-      <div class="venue"><span class="chip">Shiraz University · 2015</span></div>
-      <h4>Autonomous holonomic navigation: a vision-IMU sensor fusion approach using reinforcement learning optimization</h4>
-      <p>A three-wheel omni-directional robot with closed-loop motor control, visual-inertial odometry fusing IMU and fiducial-marker vision (complementary and extended Kalman filters), convex trajectory optimisation, and a Q-learning agent tuned through real-world trials.</p>
-    </div>
-  </article>
-</div>
-
-<h2 id="publications">Publications</h2>
-
-<h3 class="group">Journal articles</h3>
-<ol class="pubs" reversed>
-  <li><span class="t">Khandan A, <b>Fathian R</b>, Chiu LZF, Carey JP, Rouhani H. A novel approach to assessing ice skating sprint performance using wearable sensors.</span> <i>Annals of Biomedical Engineering</i>, 2026. <a href="https://doi.org/10.1007/s10439-026-04146-1">doi</a></li>
-  <li><span class="t"><b>Fathian R</b>, Khandan A, Rahmanifar N, Ho C, Rouhani H. Monitoring wheelchair propulsion patterns: feasibility and validity of using wearable sensors.</span> <i>Journal of NeuroEngineering and Rehabilitation</i> 23:14, 2026. <a href="https://doi.org/10.1186/s12984-025-01823-5">doi</a> · <a href="https://rfathian.github.io/wheelchair-propulsion-patterns-jner-2026/">project page</a></li>
-  <li><span class="t">Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H. Variation of kinematic metrics with perceived fatigue in ice skating measured using wearable sensors.</span> <i>Journal of Strength and Conditioning Research</i> 39(10):e1178–e1187, 2025. <a href="https://doi.org/10.1519/JSC.0000000000005181">doi</a></li>
-  <li><span class="t"><b>Fathian R</b>, Khandan A, Rahmanifar N, Ho C, Rouhani H. Feasibility and validity of wearable sensors for monitoring temporal parameters in manual wheelchair propulsion.</span> <i>IEEE Journal of Biomedical and Health Informatics</i> 28(9):5239–5246, 2024. <a href="https://doi.org/10.1109/JBHI.2024.3407525">doi</a> · <a href="https://github.com/Rfathian/wheelchair-propulsion-events-jbhi-2024">project page</a></li>
-  <li><span class="t"><b>Fathian R</b>, Khandan A, Chiu LZF, Rouhani H. Assessment of countermovement jump with and without arm swing using a single inertial measurement unit.</span> <i>Sports Biomechanics</i> 23(11):2390–2407, 2024. <a href="https://doi.org/10.1080/14763141.2022.2032296">doi</a> · <a href="https://rfathian.github.io/IMU-Countermovement-Jump/">project page</a></li>
-  <li><span class="t">Shahriarirad R, Meshkati Yazd SM, <b>Fathian R</b>, Fallahi M, Ghadiani Z, Nafissi N. Prediction of sentinel lymph node metastasis in breast cancer patients based on preoperative features: a deep machine learning approach.</span> <i>Scientific Reports</i> 14:1351, 2024. <a href="https://doi.org/10.1038/s41598-024-51244-y">doi</a> · <a href="https://github.com/Rfathian/breast-cancer-sln-tabnet-2024">project page</a></li>
-  <li><span class="t"><b>Fathian R</b>, Phan S, Ho C, Rouhani H. Face touch monitoring using an instrumented wristband using dynamic time warping and k-nearest neighbours.</span> <i>PLOS ONE</i> 18(2):e0281778, 2023. <a href="https://doi.org/10.1371/journal.pone.0281778">doi</a> · <a href="https://rfathian.github.io/face-touch-wristband-plosone-2023/">project page</a></li>
-  <li><span class="t">Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H. Assessment of three-dimensional kinematics of high- and low-calibre hockey skaters on synthetic ice using wearable sensors.</span> <i>Sensors</i> 23(1):334, 2023. <a href="https://doi.org/10.3390/s23010334">doi</a></li>
-  <li><span class="t">Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H. Measurement of temporal and spatial parameters of ice hockey skating using a wearable system.</span> <i>Scientific Reports</i> 12:22280, 2022. <a href="https://doi.org/10.1038/s41598-022-26777-9">doi</a></li>
-</ol>
-
-<h3 class="group">Conference papers and abstracts</h3>
-<ol class="pubs" reversed>
-  <li><span class="t"><b>Fathian R</b>, Khandan A, Ho C, Rouhani H. Classifying manual wheelchair propulsion over-rim and under-rim techniques.</span> Canadian Society for Biomechanics (CSB) Conference, Edmonton, 2024.</li>
-  <li><span class="t"><b>Fathian R</b>, Khandan A, Ho C, Rouhani H. Estimating push phase duration of wheelchair propulsion using hand mounted IMU.</span> <i>Topics in Spinal Cord Injury Rehabilitation</i> 29(Suppl):233, 2023. 10th National Spinal Cord Injury Conference, Toronto. Student Competition (Technology Innovation), 2nd Place Award.</li>
-  <li><span class="t"><b>Fathian R</b>, Khandan A, Rouhani H. Exploring feasibility of using IMU data from diverse activities to detect biomechanical parameters.</span> 23rd Alberta Biomedical Engineering Conference (ABBME), Banff, 2023. <a href="https://rfathian.github.io/IMU-NET/">project page</a></li>
-  <li><span class="t"><b>Fathian R</b>, Khandan A, Nazarahari M, Rouhani H. Gait phase identification based on IMU and gradient-boosted models.</span> 28th Congress of the European Society of Biomechanics (ESB), Maastricht, 2023.</li>
-  <li><span class="t">Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H. Comparison of high- and low-calibre ice skaters stride time and stride length on a synthetic ice surface.</span> 28th Congress of the European Society of Biomechanics (ESB), Maastricht, 2023.</li>
-  <li><span class="t"><b>Fathian R</b>, Phan S, Ho C, Rouhani H. A wearable sensor to detect face touch and prevent spread of infection.</span> CSME International Congress, Edmonton, 2022. <a href="https://doi.org/10.7939/r3-6mgq-zh93">doi</a></li>
-  <li><span class="t">Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H. Comparison of high- and low-calibre ice skaters stride time and stride length on a synthetic ice surface.</span> CSME International Congress, Edmonton, 2022. <a href="https://doi.org/10.7939/r3-g6ce-s334">doi</a></li>
-  <li><span class="t">Aghazadeh F, <b>Fathian R</b>, Zheng B, Tavakoli M, Rouhani H. Experts employ a target-locking behaviour in laparoscopic surgery.</span> CSME International Congress, Edmonton, 2022. <a href="https://doi.org/10.7939/r3-1jyw-eq10">doi</a></li>
-  <li><span class="t">Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H. Intra-subject repeatability of joint angle measurement during skating on synthetic ice.</span> XXVIII Congress of the International Society of Biomechanics (ISB), Stockholm, 2021.</li>
-  <li><span class="t"><b>Fathian R</b>, Noamani A, Ho C, Rouhani H. Manual wheelchair stroke time estimation using hand-mounted sensor.</span> CSME International Congress, Charlottetown, 2021. <i>Progress in Canadian Mechanical Engineering</i>, vol. 4.</li>
-  <li><span class="t">Xing K, <b>Fathian R</b>, Ho C, Rouhani H. Sitting direction assessment for interface pressure measurement using center of pressure.</span> CSME International Congress, Charlottetown, 2021.</li>
-  <li><span class="t"><b>Fathian R</b>, Khandan A, Chiu LZF, Rouhani H. Jump height estimation using a single wearable inertial sensor mounted on sacrum.</span> CSME International Congress, Charlottetown, 2020.</li>
-  <li><span class="t"><b>Fathian R</b>, Khandan A, Chiu LZF, Rouhani H. Vertical jump height estimation using reconstructed pelvis method in countermovement jump.</span> 21st Biennial Meeting of the Canadian Society for Biomechanics (CSB), Montreal, 2020.</li>
-  <li><span class="t">Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H. Ice-skating temporal events detection using inertial sensors data.</span> 21st Alberta Biomedical Engineering Conference (ABBME), Banff, 2020.</li>
-  <li><span class="t"><b>Fathian R</b>, Chiu LZF, Rouhani H. Countermovement jump phase detection using a single tri-axial accelerometer placed on the foot.</span> 20th Alberta Biomedical Engineering Conference (ABBME), Banff, 2019.</li>
-</ol>
-
-<h3 class="group">Early conference papers (in Farsi)</h3>
-<ol class="pubs" reversed>
-  <li><span class="t">Optimization of the on-off angle range of the pneumatic actuators of the Shiraz University lower extremity exoskeleton.</span> Annual Conference of the Iranian Society of Mechanical Engineers (ISME), Tehran, 2017. With A. Aghamaleki Sarvestani, M. Eghtesad and A. Moeini.</li>
-  <li><span class="t">4-wheel robot positioning using image processing techniques and comparison of experimental data with the desirable path.</span> Annual Conference of the Iranian Society of Mechanical Engineers (ISME), Tehran, 2017. With A. Moeini, M. Eghtesad and A. Aghamaleki Sarvestani.</li>
-</ol>
-
-<h3 class="group">Thesis</h3>
-<ol class="pubs" reversed>
-  <li><span class="t"><b>Fathian R</b>. Biomechanical assessment of countermovement jumping using wearable technologies.</span> MSc thesis, University of Alberta, 2020. <a href="https://doi.org/10.7939/r3-21he-zc95">doi</a></li>
-</ol>
+<section class="theme"><h3>Manual wheelchair propulsion</h3><article class="item big" data-tags="conference journal page"><img class="thumb" src="https://rfathian.github.io/wheelchair-propulsion-patterns-jner-2026/figures/fig1_patterns.png" alt="The four manual wheelchair propulsion patterns" loading="lazy"><div class="txt"><div class="kind">Journal article</div><h4>Monitoring wheelchair propulsion patterns: feasibility and validity of using wearable sensors</h4><div class="meta"><b>Fathian R</b>, Khandan A, Rahmanifar N, Ho C, Rouhani H · <i>Journal of NeuroEngineering and Rehabilitation 23:14</i> · 2026</div><p class="sum">Semicircular, arc, single-loop and double-loop propulsion classified from one hand IMU with wavelet features: 95% accuracy on people the model never saw.</p><div class=links><a href="https://doi.org/10.1186/s12984-025-01823-5">Paper</a> · <a href="https://rfathian.github.io/wheelchair-propulsion-patterns-jner-2026/">Project page</a></div><details class="earlier"><summary>Earlier version (1)</summary><ul><li><b>Fathian R</b>, Khandan A, Ho C, Rouhani H. Classifying manual wheelchair propulsion over-rim and under-rim techniques. <i>Canadian Society for Biomechanics Conference, Edmonton</i>, 2024.</li></ul></details></div></article><article class="item big" data-tags="conference journal page"><img class="thumb" src="assets/jbhi.jpg" alt="Graphical abstract: hand-mounted IMU, wavelet-based contact and release detection with cadence adaptation, estimated push and recovery durations" loading="lazy"><div class="txt"><div class="kind">Journal article</div><h4>Feasibility and validity of wearable sensors for monitoring temporal parameters in manual wheelchair propulsion</h4><div class="meta"><b>Fathian R</b>, Khandan A, Rahmanifar N, Ho C, Rouhani H · <i>IEEE Journal of Biomedical and Health Informatics 28(9):5239–5246</i> · 2024</div><p class="sum">Hand contact and release on the push-rim from one hand IMU, with a wavelet detector that adapts to propulsion speed. Validated against an instrumented wheelchair in 23 participants.</p><div class=links><a href="https://doi.org/10.1109/JBHI.2024.3407525">Paper</a> · <a href="https://rfathian.github.io/wheelchair-propulsion-events-jbhi-2024/">Project page</a></div><details class="earlier"><summary>Earlier versions (2)</summary><ul><li><b>Fathian R</b>, Khandan A, Ho C, Rouhani H. Estimating push phase duration of wheelchair propulsion using hand mounted IMU. <i>Topics in Spinal Cord Injury Rehabilitation 29(Suppl):233; 10th National Spinal Cord Injury Conference, Toronto. Student Competition (Technology Innovation), 2nd Place Award</i>, 2023. <a href="assets/pushphase.jpg">poster</a></li><li><b>Fathian R</b>, Noamani A, Ho C, Rouhani H. Manual wheelchair stroke time estimation using hand-mounted sensor. <i>CSME International Congress, Charlottetown; Progress in Canadian Mechanical Engineering vol. 4</i>, 2021.</li></ul></details></div></article></section>
+<section class="theme"><h3>Wearable sensing in sport</h3><article class="item row" data-tags="journal"><div class="txt"><div class="kind">Journal article</div><h4>A novel approach to assessing ice skating sprint performance using wearable sensors</h4><div class="meta">Khandan A, <b>Fathian R</b>, Chiu LZF, Carey JP, Rouhani H · <i>Annals of Biomedical Engineering</i> · 2026</div><div class=links><a href="https://doi.org/10.1007/s10439-026-04146-1">Paper</a></div></div></article><article class="item row" data-tags="journal"><div class="txt"><div class="kind">Journal article</div><h4>Variation of kinematic metrics with perceived fatigue in ice skating measured using wearable sensors</h4><div class="meta">Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H · <i>Journal of Strength and Conditioning Research 39(10):e1178–e1187</i> · 2025</div><div class=links><a href="https://doi.org/10.1519/JSC.0000000000005181">Paper</a></div></div></article><article class="item big" data-tags="conference journal page thesis"><img class="thumb cover" src="https://rfathian.github.io/IMU-Countermovement-Jump/static/images/IMU%20for%20Countermovement%20Jump.jpg" alt="Sequence of a countermovement jump with a sacrum-mounted IMU" loading="lazy"><div class="txt"><div class="kind">Journal article</div><h4>Assessment of countermovement jump with and without arm swing using a single inertial measurement unit</h4><div class="meta"><b>Fathian R</b>, Khandan A, Chiu LZF, Rouhani H · <i>Sports Biomechanics 23(11):2390–2407</i> · 2024</div><p class="sum">Jump height with and without arm swing from one sacrum IMU, validated against a force plate and motion capture recorded at the same time.</p><div class=links><a href="https://doi.org/10.1080/14763141.2022.2032296">Paper</a> · <a href="https://rfathian.github.io/IMU-Countermovement-Jump/">Project page</a></div><details class="earlier"><summary>Earlier versions (4)</summary><ul><li><b>Fathian R</b>. Biomechanical assessment of countermovement jumping using wearable technologies. <i>MSc thesis, University of Alberta</i>, 2020. <a href="https://doi.org/10.7939/r3-21he-zc95">doi</a></li><li><b>Fathian R</b>, Khandan A, Chiu LZF, Rouhani H. Jump height estimation using a single wearable inertial sensor mounted on sacrum. <i>CSME International Congress, Charlottetown</i>, 2020.</li><li><b>Fathian R</b>, Khandan A, Chiu LZF, Rouhani H. Vertical jump height estimation using reconstructed pelvis method in countermovement jump. <i>21st Biennial Meeting of the Canadian Society for Biomechanics, Montreal</i>, 2020.</li><li><b>Fathian R</b>, Chiu LZF, Rouhani H. Countermovement jump phase detection using a single tri-axial accelerometer placed on the foot. <i>20th Alberta Biomedical Engineering Conference, Banff</i>, 2019.</li></ul></details></div></article><article class="item big" data-tags="conference journal"><img class="thumb" src="assets/hockey3d.jpg" alt="Root-mean-square error of joint angles estimated by wearable sensors during skating" loading="lazy"><div class="txt"><div class="kind">Journal article</div><h4>Assessment of three-dimensional kinematics of high- and low-calibre hockey skaters on synthetic ice using wearable sensors</h4><div class="meta">Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H · <i>Sensors 23(1):334</i> · 2023</div><p class="sum">Lower-limb joint angles of hockey skaters from wearable sensors, compared between high- and low-calibre players.</p><div class=links><a href="https://doi.org/10.3390/s23010334">Paper</a></div><details class="earlier"><summary>Earlier versions (3)</summary><ul><li>Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H. Comparison of high- and low-calibre ice skaters stride time and stride length on a synthetic ice surface. <i>28th Congress of the European Society of Biomechanics, Maastricht</i>, 2023.</li><li>Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H. Comparison of high- and low-calibre ice skaters stride time and stride length on a synthetic ice surface. <i>CSME International Congress, Edmonton</i>, 2022. <a href="https://doi.org/10.7939/r3-g6ce-s334">doi</a></li><li>Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H. Intra-subject repeatability of joint angle measurement during skating on synthetic ice. <i>XXVIII Congress of the International Society of Biomechanics, Stockholm</i>, 2021.</li></ul></details></div></article><article class="item big" data-tags="conference journal"><img class="thumb" src="assets/hockeytemporal.jpg" alt="Skate acceleration and ground reaction force with detected stride events" loading="lazy"><div class="txt"><div class="kind">Journal article</div><h4>Measurement of temporal and spatial parameters of ice hockey skating using a wearable system</h4><div class="meta">Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H · <i>Scientific Reports 12:22280</i> · 2022</div><p class="sum">Skate-mounted IMUs detect stride events and estimate temporal and spatial skating parameters.</p><div class=links><a href="https://doi.org/10.1038/s41598-022-26777-9">Paper</a></div><details class="earlier"><summary>Earlier version (1)</summary><ul><li>Khandan A, <b>Fathian R</b>, Carey JP, Rouhani H. Ice-skating temporal events detection using inertial sensors data. <i>21st Alberta Biomedical Engineering Conference, Banff</i>, 2020.</li></ul></details></div></article></section>
+<section class="theme"><h3>Wearables for health and daily life</h3><article class="item big" data-tags="conference journal page"><img class="thumb" src="assets/facetouch.jpg" alt="Wrist-worn IMU and the DTW processing of a face touch" loading="lazy"><div class="txt"><div class="kind">Journal article</div><h4>Face touch monitoring using an instrumented wristband using dynamic time warping and k-nearest neighbours</h4><div class="meta"><b>Fathian R</b>, Phan S, Ho C, Rouhani H · <i>PLOS ONE 18(2):e0281778</i> · 2023</div><p class="sum">Dynamic time warping and k-nearest neighbours detect face touches from one smartwatch-style sensor, in the lab and during daily life.</p><div class=links><a href="https://doi.org/10.1371/journal.pone.0281778">Paper</a> · <a href="https://rfathian.github.io/face-touch-wristband-plosone-2023/">Project page</a></div><details class="earlier"><summary>Earlier version (1)</summary><ul><li><b>Fathian R</b>, Phan S, Ho C, Rouhani H. A wearable sensor to detect face touch and prevent spread of infection. <i>CSME International Congress, Edmonton</i>, 2022. <a href="https://doi.org/10.7939/r3-6mgq-zh93">doi</a></li></ul></details></div></article><article class="item row" data-tags="conference page"><div class="txt"><div class="kind">Conference paper</div><h4>Exploring feasibility of using IMU data from diverse activities to detect biomechanical parameters</h4><div class="meta"><b>Fathian R</b>, Khandan A, Rouhani H · <i>23rd Alberta Biomedical Engineering Conference, Banff</i> · 2023</div><p class="sum">Can IMU data pooled from many activities improve the accuracy and data efficiency of biomechanical estimates? An early step towards IMU foundation models.</p><div class=links><a href="https://rfathian.github.io/IMU-NET/">Project page</a></div></div></article><article class="item row" data-tags="conference"><div class="txt"><div class="kind">Conference paper</div><h4>Gait phase identification based on IMU and gradient-boosted models</h4><div class="meta"><b>Fathian R</b>, Khandan A, Nazarahari M, Rouhani H · <i>28th Congress of the European Society of Biomechanics, Maastricht</i> · 2023</div></div></article><article class="item row" data-tags="conference"><div class="txt"><div class="kind">Conference paper</div><h4>Sitting direction assessment for interface pressure measurement using center of pressure</h4><div class="meta">Xing K, <b>Fathian R</b>, Ho C, Rouhani H · <i>CSME International Congress, Charlottetown</i> · 2021</div></div></article></section>
+<section class="theme"><h3>Machine learning for clinical prediction and surgery</h3><article class="item big" data-tags="page project"><img class="thumb" src="https://raw.githubusercontent.com/Rfathian/sln-tabular-foundation-models/main/figures/banner.png" alt="Project banner for tabular foundation models on sentinel lymph node prediction" loading="lazy"><div class="txt"><div class="kind">Project</div><h4>Tabular foundation models for preoperative prediction of sentinel lymph node metastasis in breast cancer</h4><div class="meta"><b>Fathian R</b> · <i>Manuscript in preparation</i> · 2026</div><p class="sum">TabPFN and TabICL against CatBoost, TabNet and logistic regression, under repeated, temporal and cross-population validation.</p><div class=links><a href="https://github.com/Rfathian/sln-tabular-foundation-models">Project page</a></div></div></article><article class="item big" data-tags="journal page"><img class="thumb" src="https://raw.githubusercontent.com/Rfathian/breast-cancer-sln-tabnet-2024/main/figures/banner.png" alt="Project banner for sentinel lymph node prediction with TabNet" loading="lazy"><div class="txt"><div class="kind">Journal article</div><h4>Prediction of sentinel lymph node metastasis in breast cancer patients based on preoperative features: a deep machine learning approach</h4><div class="meta">Shahriarirad R, Meshkati Yazd SM, <b>Fathian R</b>, Fallahi M, Ghadiani Z, Nafissi N · <i>Scientific Reports 14:1351</i> · 2024</div><p class="sum">Attention-based deep learning (TabNet) on preoperative features from 1,832 patients, compared with logistic regression.</p><div class=links><a href="https://doi.org/10.1038/s41598-024-51244-y">Paper</a> · <a href="https://github.com/Rfathian/breast-cancer-sln-tabnet-2024">Project page</a></div></div></article><article class="item row" data-tags="conference"><div class="txt"><div class="kind">Conference paper</div><h4>Experts employ a target-locking behaviour in laparoscopic surgery</h4><div class="meta">Aghazadeh F, <b>Fathian R</b>, Zheng B, Tavakoli M, Rouhani H · <i>CSME International Congress, Edmonton</i> · 2022</div><div class=links><a href="https://doi.org/10.7939/r3-1jyw-eq10">doi</a></div></div></article></section>
+<section class="theme"><h3>Robotics</h3><article class="item row" data-tags="conference"><div class="txt"><div class="kind">Conference paper</div><h4>Optimization of the on-off angle range of the pneumatic actuators of the Shiraz University lower extremity exoskeleton</h4><div class="meta">with A. Aghamaleki Sarvestani, M. Eghtesad and A. Moeini · <i>Iranian Society of Mechanical Engineers Annual Conference, Tehran (in Farsi)</i> · 2017</div></div></article><article class="item row" data-tags="conference"><div class="txt"><div class="kind">Conference paper</div><h4>4-wheel robot positioning using image processing techniques and comparison of experimental data with the desirable path</h4><div class="meta">with A. Moeini, M. Eghtesad and A. Aghamaleki Sarvestani · <i>Iranian Society of Mechanical Engineers Annual Conference, Tehran (in Farsi)</i> · 2017</div></div></article><article class="item row" data-tags="project"><div class="txt"><div class="kind">Project</div><h4>Autonomous holonomic navigation: a vision-IMU sensor fusion approach using reinforcement learning optimization</h4><div class="meta"><i>Project, Shiraz University</i> · 2015</div><p class="sum">A three-wheel omni-directional robot with closed-loop motor control, visual-inertial odometry fusing IMU and fiducial-marker vision (complementary and extended Kalman filters), convex trajectory optimisation, and a Q-learning agent tuned through real-world trials.</p></div></article></section>
 
 <footer>
   Page content: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Images are from the authors' own conference materials or open-access articles; each project page states its sources.
 </footer>
 </div>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.filters button');
+  function apply(f){
+    btns.forEach(function(b){b.setAttribute('aria-pressed', b.dataset.f===f ? 'true':'false');});
+    document.querySelectorAll('.item').forEach(function(it){
+      var t=(it.dataset.tags||'').split(' ');
+      it.classList.toggle('hidden', !(f==='all' || t.indexOf(f)>=0));
+      if(f==='conference'){ it.querySelectorAll('details.earlier').forEach(function(d){d.open=true;}); }
+    });
+    document.querySelectorAll('section.theme').forEach(function(s){
+      s.classList.toggle('hidden', !s.querySelector('.item:not(.hidden)'));
+    });
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.f);});});
+})();
+</script>
 </body>
 </html>

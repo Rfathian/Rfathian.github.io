@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramin Fathian | Research</title>
+<meta name="description" content="Research of Ramin Fathian: wearable sensors, inertial measurement units (IMU) and machine learning for biomechanics, rehabilitation, sport and healthcare. Papers, project pages and code.">
+<meta name="author" content="Ramin Fathian">
+<link rel="canonical" href="https://rfathian.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Ramin Fathian | Research">
+<meta property="og:description" content="Wearable sensors, IMUs and machine learning for biomechanics, rehabilitation, sport and healthcare.">
+<meta property="og:url" content="https://rfathian.github.io/">
+<meta property="og:image" content="https://rfathian.github.io/assets/jbhi.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ramin Fathian",
+  "url": "https://rfathian.github.io/",
+  "image": "https://rfathian.github.io/assets/headshot.jpg",
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Alberta"},
+  "knowsAbout": ["wearable sensors", "inertial measurement units", "biomechanics", "machine learning", "time-series foundation models", "rehabilitation engineering"],
+  "sameAs": [
+    "https://www.raminfathian.com",
+    "https://scholar.google.com/citations?user=jAjtxlgAAAAJ",
+    "https://orcid.org/0000-0003-3157-7315",
+    "https://www.linkedin.com/in/rfathian/",
+    "https://github.com/Rfathian"
+  ]
+}
+</script>
+<style>
+:root{
+  --surface:#fcfcfb; --card:#ffffff; --ink:#0b0b0b; --ink2:#52514e; --muted:#8a8984;
+  --line:#e4e3df; --accent:#2a78d6; --chip:#eef4fc; --imgbg:#ffffff;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --surface:#1a1a19; --card:#232321; --ink:#f0efec; --ink2:#c3c2b7; --muted:#8d8c86;
+    --line:#383835; --accent:#3987e5; --chip:#1f2c3d; --imgbg:#f4f3f0;
+  }
+}
+:root[data-theme="dark"]{
+  --surface:#1a1a19; --card:#232321; --ink:#f0efec; --ink2:#c3c2b7; --muted:#8d8c86;
+  --line:#383835; --accent:#3987e5; --chip:#1f2c3d; --imgbg:#f4f3f0;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface);color:var(--ink);
+  font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:1000px;margin:0 auto;padding:44px 16px 64px}
+header.top{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+header.top img{width:140px;height:140px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+header.top .who{flex:1;min-width:260px}
+h1{font-size:2.2rem;line-height:1.15;margin:0 0 .35rem;letter-spacing:-.01em}
+p.lead{color:var(--ink2);font-size:1.05rem;max-width:760px;margin:.2rem 0 .8rem}
+.links-top{display:flex;flex-wrap:wrap;gap:.5rem}
+.links-top a{border:1px solid var(--line);border-radius:999px;padding:.28rem .85rem;font-size:.9rem;color:var(--ink)}
+.links-top a:hover{border-color:var(--accent);text-decoration:none}
+h2{font-size:1.35rem;margin:2.4rem 0 .2rem}
+.counts{color:var(--ink2);font-size:.92rem;margin:0 0 .9rem}
+.filters{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 .4rem;position:sticky;top:0;background:var(--surface);padding:.6rem 0;z-index:2}
+.filters button{font:inherit;font-size:.88rem;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:999px;padding:.3rem .9rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+section.theme h3{font-size:1.05rem;color:var(--ink2);font-weight:600;margin:2rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 14px;overflow:hidden}
+.item.big{display:grid;grid-template-columns:260px 1fr}
+.item .thumb{width:100%;height:100%;min-height:150px;max-height:230px;object-fit:contain;background:var(--imgbg);border-right:1px solid var(--line)}
+.item .thumb.cover{object-fit:cover}
+.item.row{border-style:dashed}
+.txt{padding:14px 16px;display:flex;flex-direction:column;gap:.35rem;min-width:0}
+.kind{font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.txt h4{font-size:1.02rem;line-height:1.32;margin:0}
+.meta{font-size:.88rem;color:var(--ink2)}
+.meta b{color:var(--ink)}
+.sum{margin:0;color:var(--ink2);font-size:.92rem}
+.links{font-size:.92rem}
+details.earlier{font-size:.86rem;color:var(--ink2)}
+details.earlier summary{cursor:pointer;color:var(--ink2)}
+details.earlier ul{margin:.35rem 0 0;padding-left:1.1rem}
+details.earlier li{margin:.25rem 0}
+details.earlier b{color:var(--ink)}
+.hidden{display:none !important}
+footer{margin-top:3rem;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:1rem}
+@media (max-width:680px){
+  .item.big{grid-template-columns:1fr}
+  .item .thumb{border-right:0;border-bottom:1px solid var(--line);max-height:220px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <img src="assets/headshot.jpg" alt="Portrait of Ramin Fathian">
+  <div class="who">
+    <h1>Ramin Fathian</h1>
+    <p class="lead">Wearable sensors and machine learning for human movement, rehabilitation, sport and healthcare. PhD candidate at the University of Alberta (Neuromuscular Control &amp; Biomechanics Lab).</p>
+    <nav class="links-top" aria-label="Profiles">
+      <a href="https://www.raminfathian.com">Website</a>
+      <a href="https://scholar.google.com/citations?user=jAjtxlgAAAAJ">Google Scholar</a>
+      <a href="https://orcid.org/0000-0003-3157-7315">ORCID</a>
+      <a href="https://www.linkedin.com/in/rfathian/">LinkedIn</a>
+      <a href="https://github.com/Rfathian">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<h2 id="research">Research</h2>
+<p class="counts">{{N_JOURNAL}} journal articles, {{N_CONF}} conference papers and an MSc thesis, grouped by topic. Conference versions are listed under the journal paper they led to.</p>
+<div class="filters" role="group" aria-label="Filter">
+  <button type="button" data-f="all" aria-pressed="true">All</button>
+  <button type="button" data-f="journal" aria-pressed="false">Journal articles</button>
+  <button type="button" data-f="conference" aria-pressed="false">Conference papers</button>
+  <button type="button" data-f="page" aria-pressed="false">With project page</button>
+</div>
+
+{{SECTIONS}}
+
+<footer>
+  Page content: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Images are from the authors' own conference materials or open-access articles; each project page states its sources.
+</footer>
+</div>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.filters button');
+  function apply(f){
+    btns.forEach(function(b){b.setAttribute('aria-pressed', b.dataset.f===f ? 'true':'false');});
+    document.querySelectorAll('.item').forEach(function(it){
+      var t=(it.dataset.tags||'').split(' ');
+      it.classList.toggle('hidden', !(f==='all' || t.indexOf(f)>=0));
+      if(f==='conference'){ it.querySelectorAll('details.earlier').forEach(function(d){d.open=true;}); }
+    });
+    document.querySelectorAll('section.theme').forEach(function(s){
+      s.classList.toggle('hidden', !s.querySelector('.item:not(.hidden)'));
+    });
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.f);});});
+})();
+</script>
+</body>
+</html>
