@@ -238,9 +238,24 @@ MEDIA = {
              source="University of Alberta News · Feb 2026 (covers this paper)",
              url="https://www.ualberta.ca/en/news/spotlights/2026/02-feb/ai-powered-sensors-predict-fatigue-in-skaters.html")],
     "Feasibility and validity of wearable sensors": [
+        dict(type="video", title="2019–20 Innovation Fund Recipients Pitch Their Projects (includes Ramin Fathian's pitch)",
+             source="SMART Network · YouTube · Dec 2020",
+             url="https://www.youtube.com/watch?v=AuhlL3_dSJ0", yt="AuhlL3_dSJ0"),
         dict(type="award", title="Winner of the SMART Network Innovation Fund (shoulder strain injury in wheelchair users)",
              source="Neuromuscular Control & Biomechanics Lab · Aug 2020",
              url="https://www.ncbl.ualberta.ca/news/2020/8/25/ramin-fathian-winner-of-smart-network-innovation-fund")],
+    "Face touch monitoring": [
+        dict(type="video", title="Wearable sensors can enable remote health monitoring and telerehabilitation during a pandemic",
+             source="SMART Network Mini-Symposium · YouTube · Feb 2021",
+             url="https://www.youtube.com/watch?v=-wRkXwVXBUg", yt="-wRkXwVXBUg")],
+    "Sitting direction assessment": [
+        dict(type="video", title="Sitting direction assessment using center of pressure measured from pressure sensitive mat",
+             source="Autonomous Systems Initiative · YouTube · May 2021 (talk by Kanglin Xing)",
+             url="https://www.youtube.com/watch?v=aHzti7OMnBM", yt="aHzti7OMnBM")],
+    "Experts employ a target-locking": [
+        dict(type="video", title="Automatic and objective surgical skill assessment (related talk by Farzad Aghazadeh)",
+             source="Autonomous Systems Initiative · YouTube · May 2021",
+             url="https://www.youtube.com/watch?v=17MA5khZ4rA", yt="17MA5khZ4rA")],
 }
 
 for _e in ENTRIES:

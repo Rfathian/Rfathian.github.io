@@ -55,6 +55,9 @@ def main() -> None:
             if links:
                 line += f" {links}"
             out.append(line)
+            for x in e.get("media") or []:
+                icon = {"video": "▶", "news": "📰", "award": "🏆"}.get(x["type"], "🔗")
+                out.append(f"  {icon} [{x['title']}]({x['url']}) <sub>{x.get('source', '')}</sub>  ")
             if e.get("earlier"):
                 n = len(e["earlier"])
                 out.append(f"  <details><summary>Earlier version{'s' if n > 1 else ''} ({n})</summary>\n")

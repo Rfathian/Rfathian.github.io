@@ -152,6 +152,7 @@ section.theme h3::before{content:"";width:10px;height:10px;border-radius:3px;bac
 .ml-h{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
 .media{display:flex;gap:.55rem;align-items:flex-start;font-size:.84rem;color:var(--ink)}
 .media small{display:block;color:var(--muted);font-size:.75rem}
+.media .ytthumb{width:96px;height:54px;flex:none;border-radius:8px;object-fit:cover;box-shadow:var(--shadow)}
 .media .mi{width:24px;height:24px;flex:none;border-radius:7px;background:var(--surface2);display:grid;place-items:center;font-size:.75rem}
 details.earlier{font-size:.82rem;color:var(--ink2);background:var(--surface2);border-radius:10px;padding:.45rem .7rem}
 details.earlier summary{cursor:pointer;font-weight:600;color:var(--ink2)}
@@ -199,7 +200,7 @@ footer{margin:40px 0 0;padding:28px 0 40px;border-top:1px solid var(--line);colo
       <div class="stat"><b>{{N_JOURNAL}}</b><span>journal articles</span></div>
       <div class="stat"><b>{{N_CONF}}</b><span>conference papers</span></div>
       <div class="stat"><b>{{N_PAGES}}</b><span>project pages</span></div>
-      <div class="stat"><b>{{N_MEDIA}}</b><span>news &amp; awards</span></div>
+      <div class="stat"><b>{{N_MEDIA}}</b><span>videos, news &amp; awards</span></div>
     </div>
   </div>
 </section>
@@ -214,7 +215,7 @@ footer{margin:40px 0 0;padding:28px 0 40px;border-top:1px solid var(--line);colo
         <button type="button" data-f="journal" aria-pressed="false">Journal</button>
         <button type="button" data-f="conference" aria-pressed="false">Conference</button>
         <button type="button" data-f="page" aria-pressed="false">Project page</button>
-        <button type="button" data-f="media" aria-pressed="false">News &amp; awards</button>
+        <button type="button" data-f="media" aria-pressed="false">Videos &amp; news</button>
       </div>
       <label class="search"><input id="q" type="search" placeholder="Search titles, authors, methods…" aria-label="Search"></label>
     </div>

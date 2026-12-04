@@ -50,10 +50,13 @@ def media_html(e: dict) -> str:
     m = e.get("media") or []
     if not m:
         return ""
-    items = "".join(
-        f'<a class="media" href="{E(x["url"])}"><span class="mi">{MEDIA_ICON.get(x["type"], "🔗")}</span>'
-        f'<span>{E(x["title"])}<small>{E(x.get("source", ""))}</small></span></a>' for x in m)
-    return f'<div class="medialist"><div class="ml-h">News &amp; awards</div>{items}</div>'
+    def one(x):
+        lead = (f'<img class="ytthumb" src="https://i.ytimg.com/vi/{E(x["yt"])}/mqdefault.jpg" alt="" loading="lazy">'
+                if x.get("yt") else f'<span class="mi">{MEDIA_ICON.get(x["type"], "🔗")}</span>')
+        return (f'<a class="media" href="{E(x["url"])}">{lead}'
+                f'<span>{E(x["title"])}<small>{E(x.get("source", ""))}</small></span></a>')
+    items = "".join(one(x) for x in m)
+    return f'<div class="medialist"><div class="ml-h">Videos, news &amp; awards</div>{items}</div>'
 
 
 def earlier_html(e: dict) -> str:
